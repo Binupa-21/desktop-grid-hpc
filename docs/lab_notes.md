@@ -1,0 +1,1 @@
+Tested idle_logger.py on bare-metal admin-Nitro-N50-600-21 (python3-evdev + python3-psutil). idle_seconds climbed 4 -> 34 and reset to 0 on physical input. Note: apt --fix-broken install removed pre-existing broken packettracer 8.2.2 (libgl1-mesa-glx missing on Ubuntu 24.04).
